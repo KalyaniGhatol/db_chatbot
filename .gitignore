@@ -1,0 +1,18 @@
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Database
+backend/app.db
+
+# Secrets
+backend/.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Excel
+*.xlsx
+*.xlsx.xlsx
